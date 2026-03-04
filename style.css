@@ -1,0 +1,500 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.header {
+    width: 1440px;
+    height: 96px;
+    padding: 24px 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__burger {
+    display: none;
+}
+
+.header__menu {
+    display: flex;
+    gap: 32px;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.header__menu span {
+    cursor: pointer;
+}
+
+.header__btn {
+    background: black;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 4px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.intro {
+    width: 1440px;
+    padding: 60px 30px  30px 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #F5F5F5;
+}
+
+.intro__mod-img {
+    display: none;
+}
+
+.intro__text {
+    max-width: 600px;
+}
+
+.intro__title {
+    font-size: 56px;
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.intro__title span {
+    font-weight: 800;
+}
+
+.intro__title_thin {
+    font-weight: 400;
+}
+
+.intro__desc {
+    font-size: 16px;
+    color: #71717A;
+    margin: 30px 0 30px;
+    line-height: 1.6;
+}
+
+.intro__mess {
+    display: flex;
+    gap: 32px;
+}
+
+.intro__item {
+    width: 56px;
+    height: 56px;
+    border: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+}
+
+.intro__img img {
+    width: 520px;
+}
+
+.skills {
+    width: 1440px;
+    padding: 80px 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.skills {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.skills__grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 30px;
+}
+
+.skills__card {
+    border: 1px solid #000;
+    padding: 35px 20px;
+    transition: 0.3s;
+    background: #fff;
+}
+
+.skills__card span {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.skills__card_dark {
+    background: #000;
+    color: #fff;
+}
+
+.skills__card:hover {
+    transform: translateY(-5px);
+}
+
+.experience {
+    width: 1440px;
+    background: #000;
+    padding: 100px 8%;
+}
+
+.experience__list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.experience__card {
+    background: #111;
+    padding: 30px;
+    border: 1px solid #333;
+    border-radius: 8px;
+    color: #fff;
+}
+
+.experience__card_gray {
+    background: #1c1c1c;
+}
+
+.experience__top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.experience__company {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+}
+
+.experience__card p {
+    color: #aaa;
+    font-size: 15px;
+}
+.about {
+    width: 1440px;
+    padding: 120px 0;
+    display: flex;
+    gap: 81px;
+    justify-content: center;
+    background: #F5F5F5;
+}
+
+.about__img {
+    flex: 1;
+    max-width: 500px;
+    border-radius: 16px;
+    padding: 20px;
+}
+
+.about__img img {
+    width: 100%;
+    display: block;
+}
+
+.about__text {
+    flex: 1;
+    max-width: 600px;
+    margin-left: 80px;
+}
+
+.about__title {
+    font-size: 38px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+.about__title strong {
+    font-weight: 700;
+}
+
+.about__desc {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #71717A;
+}
+
+.projects {
+    width: 1440px;
+    background: #000;
+    padding: 100px 8%;
+}
+
+.projects__list {
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+.projects__item {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    color: #fff;
+}
+
+.projects__item_reverse {
+    flex-direction: row-reverse;
+}
+
+.projects__number {
+    font-size: 60px;
+    font-weight: 700;
+    opacity: 0.2;
+}
+
+.projects__content h3 {
+    font-size: 26px;
+    margin: 10px 0;
+}
+
+.projects__content p {
+    color: #aaa;
+    max-width: 450px;
+}
+
+.projects__link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #fff;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.testimonial {
+    width: 1440px;
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.testimonial__list {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.testimonial__card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.testimonial__card_dark {
+    background: #000;
+    color: #fff;
+}
+
+.testimonial__card p {
+    margin: 20px 0;
+}
+
+.testimonial__card small {
+    color: #777;
+}
+
+.testimonial__card_dark small {
+    color: #ccc;
+}
+
+.contact {
+    width: 1440px;
+    padding: 100px 8%;
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+.contact__form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact__form input,
+.contact__form textarea {
+    padding: 15px;
+    border: 1px solid #000;
+    outline: none;
+}
+
+.contact__btn {
+    padding: 15px;
+    background: #000;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.contact__info {
+    flex: 1;
+}
+
+.contact__info h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.contact__details span {
+    display: block;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+.footer {
+    width: 1440px;
+    background: #000;
+    color: #fff;
+    padding: 30px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer__logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+@media (max-width: 600px) {
+
+    .skills__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .projects__number {
+        font-size: 40px;
+    }
+
+}
+
+@media screen and (max-width: 425px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    .section-title {
+        font-size: 24px;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+    .skills {
+        padding: 60px 5%;
+    }
+
+    .skills__grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .skills__card {
+        padding: 25px 10px;
+    }
+    .experience {
+        padding: 60px 5%;
+    }
+
+    .experience__top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .experience__card {
+        padding: 20px;
+    }
+    .about {
+        flex-direction: column;
+        padding: 60px 5%;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .about__content p {
+        font-size: 14px;
+    }
+
+    .projects {
+        padding: 60px 5%;
+    }
+
+    .projects__item,
+    .projects__item_reverse {
+        flex-direction: column;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .projects__number {
+        font-size: 32px;
+    }
+
+    .projects__content h3 {
+        font-size: 18px;
+    }
+
+    .projects__content p {
+        font-size: 14px;
+    }
+
+    /* TESTIMONIAL */
+    .testimonial {
+        padding: 60px 5%;
+    }
+
+    .testimonial__list {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .testimonial__card {
+        width: 100%;
+    }
+
+    .contact {
+        flex-direction: column;
+        padding: 60px 5%;
+        gap: 40px;
+    }
+
+    .contact__info h2 {
+        font-size: 22px;
+    }
+
+    .contact__form input,
+    .contact__form textarea {
+        padding: 12px;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+}
